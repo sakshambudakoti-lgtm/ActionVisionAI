@@ -1,0 +1,51 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.env/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model caches
+.cache/
+huggingface_cache/
+models/
+*.safetensors
+*.bin
+
+# Generated videos and temporary files
+OutputVideos/
+outputs/predictions/*
+outputs/history/*
+!outputs/predictions/.gitkeep
+!outputs/history/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test Files
+tests/
